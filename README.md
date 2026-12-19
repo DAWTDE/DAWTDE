@@ -2,6 +2,10 @@
   <sub> <ins><b>Cj</b></ins>, <b>Jelly</b>, <b>Ghost</b>. Adult.</sub>
 </p>
 
+<p align="center">
+    <a href="https://www.youtube.com/watch?v=FJ38X_GGhB4&list=RDFJ38X_GGhB4&start_radio=1"><b>Click for Gaster.</b></a>
+</p>
+
 $$\color{#911421}{\text{Do not befriend try to me right away. I prefer repeated interactions beforehand.}}$$
 
 <p align="center">. . . . . .</p>
