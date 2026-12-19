@@ -2,7 +2,7 @@
   <sub> <ins><b>Cj</b></ins>, <b>Jelly</b>, <b>Ghost</b>. Adult.</sub>
 </p>
 
-$$\color{#911421}{\text{Do not befriend try to me.}}$$
+$$\color{#911421}{\text{Do not befriend try to me right away. I prefer repeated interactions beforehand.}}$$
 
 <p align="center">. . . . . .</p>
 
@@ -11,3 +11,9 @@ $$\color{#911421}{\text{Do not befriend try to me.}}$$
 </p>
 
 <p align="center">nonchalant me is.</p>
+
+<p align="center">
+  <a href="https://github.com/kittinan/spotify-github-profile">
+    <img width="200" src="https://spotify-github-profile.kittinanx.com/api/view?uid=2mmfy9kwnek0iv0ercr8uqq6m&cover_image=false&theme=default&show_offline=true&background_color=000000&interchange=true&profanity=false&hide_remaster=false&bar_color=363636">
+  </a>
+</p>
